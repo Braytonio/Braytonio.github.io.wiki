@@ -1,4 +1,4 @@
-# # This
+# This
 
 This is the Braytonio wiki.
 
